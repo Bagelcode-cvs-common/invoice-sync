@@ -4,6 +4,19 @@
 
 ---
 
+## 사전 준비사항 (Claude에게 보내기 전에)
+
+1. **Soo에게 아래 두 파일 요청** (보안 파일이라 GitHub에 없어요. 슬랙이나 드라이브로 직접 받으세요)
+   - `credentials.json`
+   - `token.json`
+   - 받은 파일 두 개를 `invoice_sync/` 폴더 안에 넣어두세요
+
+2. **인보이스 업로드할 본인 Google Drive 폴더 URL 준비** → 아래 프롬프트에 붙여넣기
+
+3. **Google Cloud Console 테스트 사용자 등록** → Soo에게 본인 @bagelcode.com 이메일을 등록해달라고 요청
+
+---
+
 아래 내용을 Claude Code에 붙여넣으세요:
 
 ---
@@ -19,14 +32,14 @@
 
 ### 1단계: 코드 다운로드
 GitHub에서 아래 레포를 클론해줘:
-[레포 URL을 여기에 입력]
+https://github.com/Bagelcode-cvs-common/invoice-sync
 
 ### 2단계: Python 패키지 설치
 requirements.txt 기반으로 필요한 패키지를 설치해줘.
 
-### 3단계: credentials.json 확인
-Soo에게 받은 credentials.json 파일을 invoice_sync/ 폴더에 넣었어.
-파일이 제대로 있는지 확인해줘.
+### 3단계: credentials.json / token.json 확인
+Soo에게 받은 credentials.json과 token.json 파일을 invoice_sync/ 폴더에 넣었어.
+파일이 두 개 다 제대로 있는지 확인해줘.
 
 ### 4단계: Google Drive 폴더 설정
 인보이스를 업로드할 내 Google Drive 폴더 URL은 아래야:
@@ -40,12 +53,6 @@ main.py를 실행해줘. 브라우저가 열리면 내 @bagelcode.com 계정으�
 ```
 
 ---
-
-## 사전 준비사항 (Claude에게 보내기 전에)
-
-1. **Soo에게 `credentials.json` 파일 요청** → invoice_sync/ 폴더에 저장
-2. **인보이스 업로드할 Google Drive 폴더 URL 준비** → 위 프롬프트에 붙여넣기
-3. **Google Cloud Console 테스트 사용자 등록** → Soo에게 본인 @bagelcode.com 이메일을 등록해달라고 요청
 
 ## 참고
 
